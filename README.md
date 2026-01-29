@@ -6,6 +6,10 @@ Shelfie is an open source project that makes it simple to capture collections of
 
 This project is in early development. See the [docs](./docs) directory for planning and design documents.
 
+## Prototypes
+
+The [prototypes](./prototypes) directory houses proof-of-concept implementations. Each is a self-contained exploration of a feature or idea that can be graduated into the main project when ready.
+
 ## Documentation
 
 - [Architecture Decision Records](./docs/adr/) — Record of significant architectural decisions
